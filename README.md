@@ -46,4 +46,4 @@ This repository contains **only a static frontend mockup and documentation**. Al
 
 The planned AI-backed recommendation, verification, employment matching, marketing and collaboration functionality is a future implementation, not part of this Round 1 repository.
 
-Do not provide real personal information in the prototype.
+
