@@ -1,6 +1,6 @@
 const app=document.querySelector('#app'), dialog=document.querySelector('#dialog'), dialogBody=document.querySelector('#dialog-body');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const state={}; // Temporary mockup state; no database or persistent user records.state.enrolled??=[];state.applied??=[];state.cart??=[];state.points??=320;state.verified??=[];state.records??=[];state.name??='Demo artisan';
+const state={enrolled:[],applied:[],cart:[],points:320,verified:[],records:[],name:'Demo artisan'}; // Temporary mockup state; no database or persistent user records.
 function save(){ /* UI-only demo: no persistent records. */ }
 const data=[
 {title:'Handloom & Jamdani',district:'Narayanganj',skill:'Weaving',image:'weaving',price:1850,product:'Handwoven cotton scarf',seller:'Shapla Weavers',mentor:'Farida Begum',class:'Jamdani basics · Friday',job:'Handloom assistant',work:'18 hours / week',pay:'৳ 4,500–6,000 / month'},
